@@ -2,7 +2,10 @@
 
 A full-stack portfolio project demonstrating React, FastAPI, WebSockets, and PostgreSQL.
 
-## What You Built
+<img width="1896" height="882" alt="Screenshot 2026-05-10 193329" src="https://github.com/user-attachments/assets/8371fdb1-fd1d-48a3-9e4c-879ac16e3ffe" />
+<img width="1903" height="632" alt="Screenshot 2026-05-10 193339" src="https://github.com/user-attachments/assets/16831979-2872-4e55-a79a-13afa03e3ff2" />
+
+## Contents
 
 ```
 flight-dashboard/
@@ -26,7 +29,7 @@ flight-dashboard/
 
 ---
 
-## Quick Start
+## How to Quick Start
 
 ### 1. Start the Backend
 
@@ -62,8 +65,6 @@ npm run dev
 
 ---
 
-## Key Concepts for Interviews
-
 ### WebSockets
 The backend runs a background task that calls `asyncio.create_task(broadcast_flight_updates())`.
 Every 2 seconds it pushes updated flight positions to **all** connected clients simultaneously.
@@ -98,17 +99,7 @@ Interactive docs: **http://localhost:8000/docs**
 
 ---
 
-## Resume Bullet Points You Can Use
-
-- Built a real-time flight tracking dashboard using React and FastAPI with WebSocket connections broadcasting live data to all connected clients
-- Implemented custom React hooks and Context API for global state management, eliminating prop-drilling across 5+ components
-- Designed a PostgreSQL schema with materialized views for pre-aggregated analytics, optimizing historical query performance
-- Created 4 interactive data visualizations using Recharts (area charts, bar charts) and a custom SVG map with animated flight markers
-- Used asyncio and asyncpg for non-blocking Python async I/O with a connection pool for concurrent database access
-
----
-
-## Extending This Project (to make it even more impressive)
+## Future Implementations
 
 - **Real data**: Add the [AviationStack](https://aviationstack.com) free API (100 req/month free)
 - **Auth**: Add JWT authentication for user accounts using `python-jose`
